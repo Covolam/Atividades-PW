@@ -1,0 +1,11 @@
+O Bootstrap é um framework front-end amplamente utilizado para o desenvolvimento de interfaces web modernas, responsivas e consistentes. Criado originalmente pelo Twitter, ele fornece um conjunto de ferramentas baseadas em HTML, CSS e JavaScript que facilitam a criação de layouts estruturados sem a necessidade de desenvolver tudo do zero.
+
+Uma das principais características do Bootstrap é seu sistema de grid responsivo, que permite organizar elementos em colunas que se adaptam automaticamente a diferentes tamanhos de tela, como celulares, tablets e computadores. Isso garante que o site mantenha uma boa aparência independentemente do dispositivo utilizado pelo usuário.
+
+Além disso, o Bootstrap oferece diversos componentes prontos, como botões, formulários, barras de navegação (navbar), modais e cards. Esses componentes já possuem estilos e comportamentos definidos, o que acelera significativamente o desenvolvimento e mantém a consistência visual do projeto.
+
+Outro ponto importante é a integração com JavaScript, que permite adicionar interatividade de forma simples, como menus colapsáveis, janelas modais e animações. Tudo isso já vem parcialmente pronto, exigindo apenas pequenas configurações para funcionar.
+
+No contexto deste projeto, o Bootstrap foi utilizado para estruturar o layout do site, garantir responsividade e facilitar a criação de elementos visuais como a navegação, os cartões de espécies e os formulários. Isso permitiu focar mais na lógica e no conteúdo, como a apresentação das Neocaridinas e a simulação de parâmetros do aquário.
+
+Em resumo, o Bootstrap é uma ferramenta essencial para desenvolvedores que desejam criar interfaces profissionais de forma rápida, organizada e eficiente.
